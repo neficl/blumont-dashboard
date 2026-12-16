@@ -1,0 +1,21 @@
+# Secrets — NEVER commit these
+.streamlit/secrets.toml
+credentials.yaml
+
+# Database (local only)
+blumont.db
+blumont.db-shm
+blumont.db-wal
+complaints.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
+
+# Excel uploads (optional — remove next line if you want to include them)
+*.xlsx
